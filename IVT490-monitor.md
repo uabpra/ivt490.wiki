@@ -1,6 +1,8 @@
 Welcome to the ivt490 wiki! (this project is under development) 
 Hardware to monitor and control the IVT490.
 
+The board can read internal states to home assistant and control ext int and temp sensor for temperature control.
+
 Image of the VPMonitor 1.2 board
 
 
