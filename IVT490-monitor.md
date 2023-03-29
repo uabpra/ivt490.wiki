@@ -2,7 +2,7 @@ Welcome to the ivt490 wiki! (this project is under development)
 Hardware to monitor and control the IVT490.
 
 The board can read internal states to home assistant and control (EXT IN) and temp sensor input (GTE 5) for temperature control.
-Additinal ports accessible for additional control, SPI, I2C, Analog port and 3.3V/5V connections.
+Additional ports accessible for additional control, SPI, I2C, Analog port and 3.3V/5V connections.
 
 Image of the VPMonitor 1.2 board
 
