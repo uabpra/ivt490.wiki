@@ -12,3 +12,8 @@ Image of the VPMonitor 1.2 board
 Board with ESP8266
 
 ![vp12_small](https://user-images.githubusercontent.com/11008997/228612115-61a0f1f8-ebcf-4d31-b04e-5315ef6a0431.jpg)
+
+
+Temperature range that can be emulated from GTE 5
+
+[temp_image.xlsx](https://github.com/uabpra/ivt490/files/11110017/temp_image.xlsx)
