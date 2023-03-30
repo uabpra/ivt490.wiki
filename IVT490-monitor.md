@@ -16,4 +16,4 @@ Board with ESP8266
 
 Temperature range that can be emulated from GTE 5
 
-[temp_image.xlsx](https://github.com/uabpra/ivt490/files/11110017/temp_image.xlsx)
+![temp_image.xlsx](https://github.com/uabpra/ivt490/files/11110017/temp_image.xlsx)
